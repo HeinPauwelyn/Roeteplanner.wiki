@@ -1,3 +1,1 @@
-<script type="text/javascript" src="https://platform.linkedin.com/badges/js/profile.js" async defer></script>
-
-<div class="LI-profile-badge"  data-version="v1" data-size="medium" data-locale="en_US" data-type="vertical" data-theme="dark" data-vanity="hein-pauwelyn-510a94116"><a class="LI-simple-link" href='https://be.linkedin.com/in/hein-pauwelyn-510a94116?trk=profile-badge'>Hein Pauwelyn</a></div>
+[![](https://cloud.githubusercontent.com/assets/16222780/17367276/b0b23960-598f-11e6-8d8a-7524e4ec520b.png)](https://www.linkedin.com/in/hein-pauwelyn-510a94116)
