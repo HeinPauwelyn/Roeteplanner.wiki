@@ -20,7 +20,7 @@ Hieronder ziet u nog eens de fragmenten in landschap mode.
 
 Met de navigation drawer kan je gemakkelijk gaan navigeren tussen de verschillende fragmenten.
 
-![image](https://cloud.githubusercontent.com/assets/16222780/17629116/184886da-60b9-11e6-9c46-98f5b2ec6c6a.png)
+<img src="https://cloud.githubusercontent.com/assets/16222780/17629116/184886da-60b9-11e6-9c46-98f5b2ec6c6a.png" width="250"/>
 
 # Realisatie
 
