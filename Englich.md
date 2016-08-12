@@ -37,7 +37,7 @@ The navigation drawer you can go easily navigate between the various fragments.
 
 ## The card
 
-The Google map was achieved by adding a new "Google Maps Acticity. Here, however, I changed a few things. Firstly, I did the Activity adapted by using a Fragment and override the newInstance () method so I called en route object.
+The Google map was achieved by adding a new _'Google Maps Acticity'_. Here, however, I changed a few things. Firstly, I did the `Activity` adapted by using a `Fragment` and override the `newInstance()` method so I called with a `Route` object.
 
 ![image](https://cloud.githubusercontent.com/assets/16222780/17628230/bd7b694c-60b4-11e6-998a-f3ec2d198f79.png)
 
@@ -62,7 +62,7 @@ Here I encountered a few problems.
 
 * The first problem was that the card did not respond to user actions. This is now solved by ignoring the support library.
 * Also wanted the card not reload when the user want to see him for a second time. This is solved by the answer to [this question on Stack Overflow](http://stackoverflow.com/questions/14083950/duplicate-id-tag-null-or-parent-id-with-another-fragment-for-com-google-androi/14695397#14695397).
-* The third and final problem was that the onMapReady (GoogleMap) method was not executed if the card was loaded. By adding the code below was resolved.
+* The third and final problem was that the `onMapReady(GoogleMap)` method was not executed if the card was loaded. By adding the code below was resolved.
 
 ```java
 MapFragment mapFragment = (MapFragment) getFragmentManager().findFragmentById(R.id.mapFragment);
