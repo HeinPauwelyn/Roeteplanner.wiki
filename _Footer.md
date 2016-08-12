@@ -1,7 +1,3 @@
-## Opslaan van ingevoerde plaatsen
-
-De `LocatieRepo` wordt gebruikt om de ingevoerde plaatsen weg te schrijven als local storage op het toestel. Voor alle locaties weg te schrijven in inlezen wordt er JSON gebruikt.
-
 # Bronmateriaal en documentatie
 
 * Presentaties en demo’s dhr. Walcarius S. voor het vak Mobile App. Development
