@@ -1,4 +1,4 @@
-# Index van Verslag
+# Index van home
 
 1. [Doel van de applicatie](https://github.com/HeinPauwelyn/Routeplanner/wiki#doel-van-de-applicatie)
 2. [Werking en screenshots van de applicatie](https://github.com/HeinPauwelyn/Routeplanner/wiki#werking-en-screenshots-van-de-applicatie)
