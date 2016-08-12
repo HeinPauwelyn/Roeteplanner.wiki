@@ -1,5 +1,16 @@
 > This wiki is verlag submitted with the project.
 
+# Index
+
+1. [The aim of the application](https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#the-aim-of-the-application)
+2. [Operation and screenshots of the application](https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#operation-and-screenshots-of-the-application)
+3. [Realization](https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#realization)
+   1. [The card](https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#the-card)
+   2. [To obtain the coordinates](https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#to-obtain-the-coordinates)
+   3. [Save imported places](https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#save-imported-places)
+4. [Gecreëerd door](https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#gecre%C3%ABerd-door)
+5. [Bronmateriaal en documentatie](https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#bronmateriaal-en-documentatie)
+
 # The aim of the application 
 
 The objective is to easily be brought from one point on the earth to another point. On the Google map you will find two pins. It is also to reach even drawn a line between two points in a nutshell your destination or easy to find the shortest route through the car.
