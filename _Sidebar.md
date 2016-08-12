@@ -7,7 +7,7 @@
    2. [Verkrijgen van de coördinaten](https://github.com/HeinPauwelyn/Routeplanner/wiki#verkrijgen-van-de-co%C3%B6rdinaten)
    3. [Opslaan van ingevoerde plaatsen](https://github.com/HeinPauwelyn/Routeplanner/wiki#opslaan-van-ingevoerde-plaatsen)
 
-# Footer
+# Index van footer
 
 1. [Gecreëerd door](https://github.com/HeinPauwelyn/Routeplanner/wiki#gecre%C3%ABerd-door) 
 2. [Bronmateriaal en documentatie](https://github.com/HeinPauwelyn/Routeplanner/wiki#bronmateriaal-en-documentatie)
