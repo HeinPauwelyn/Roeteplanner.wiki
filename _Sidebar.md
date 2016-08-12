@@ -9,5 +9,5 @@
 
 # Footer
 
-1. [Gecreëerd door](https://github.com/HeinPauwelyn/Routeplanner/wiki#gecre%C3%B6erd-door) 
+1. [Gecreëerd door](https://github.com/HeinPauwelyn/Routeplanner/wiki#gecre%C3%ABerd-door) 
 2. [Bronmateriaal en documentatie](https://github.com/HeinPauwelyn/Routeplanner/wiki#bronmateriaal-en-documentatie)
