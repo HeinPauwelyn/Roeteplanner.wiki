@@ -62,3 +62,7 @@ Voor het verkrijgen van de coördinaten op de nieuwe locatie activity, wordt er 
 [`http://maps.googleapis.com/maps/api/geocode/json?sensor=false&language=nlbe&address=graaf%20karel%20de%20goedelaan%20kortrijk`](http://maps.googleapis.com/maps/api/geocode/json?sensor=false&language=nlbe&address=graaf%20karel%20de%20goedelaan%20kortrijk)
 
 Het onderlijnde gedeelte is het ingevoerde adres op de activity. Google houd rekening met typ- en spellingsfouten. De teruggekeerde JSON data wordt hierna uitgelezen, verwerkt, gestockeerd in de opslagplaats en teruggestuurd naar de activity.
+
+## Opslaan van ingevoerde plaatsen
+
+De `LocatieRepo` wordt gebruikt om de ingevoerde plaatsen weg te schrijven als local storage op het toestel. Voor alle locaties weg te schrijven in inlezen wordt er JSON gebruikt.
