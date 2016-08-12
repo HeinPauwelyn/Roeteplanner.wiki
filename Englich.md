@@ -44,7 +44,8 @@ if (_route != null && _route.getAankomstLocatie() != null && _route.getVertrekLo
     googleMap.moveCamera(CameraUpdateFactory.newLatLng(vertrek));
 
     googleMap.addPolygon(new PolygonOptions().add(aankomst, vertrek).fillColor(Color.BLUE).strokeWidth(2));
-`` `
+}
+```
 
 Here I encountered a few problems.
 
@@ -52,7 +53,7 @@ Here I encountered a few problems.
 * Also wanted the card not reload when the user want to see him for a second time. This is solved by the answer to [this question on Stack Overflow](http://stackoverflow.com/questions/14083950/duplicate-id-tag-null-or-parent-id-with-another-fragment-for-com-google-androi/14695397#14695397).
 * The third and final problem was that the onMapReady (GoogleMap) method was not executed if the card was loaded. By adding the code below was resolved.
 
-```Java
+```java
 MapFragment mapFragment = (MapFragment) getFragmentManager().findFragmentById(R.id.mapFragment);
 mapFragment.getMapAsync(RoeteActivity.this);
 ```
