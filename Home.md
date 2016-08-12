@@ -1,5 +1,16 @@
 > Deze wiki is het verlag dat mee ingediend werd met het project.
 
+# Index
+
+1. [Doel van de applicatie](https://github.com/HeinPauwelyn/Routeplanner/wiki#doel-van-de-applicatie)
+2. [Werking en screenshots van de applicatie](https://github.com/HeinPauwelyn/Routeplanner/wiki#werking-en-screenshots-van-de-applicatie)
+3. [Realisatie](https://github.com/HeinPauwelyn/Routeplanner/wiki#realisatie)
+   1. [De kaart](https://github.com/HeinPauwelyn/Routeplanner/wiki#de-kaart)
+   2. [Verkrijgen van de coördinaten](https://github.com/HeinPauwelyn/Routeplanner/wiki#verkrijgen-van-de-co%C3%B6rdinaten)
+   3. [Opslaan van ingevoerde plaatsen](https://github.com/HeinPauwelyn/Routeplanner/wiki#opslaan-van-ingevoerde-plaatsen)
+4. [Gecreëerd door](https://github.com/HeinPauwelyn/Routeplanner/wiki#gecre%C3%ABerd-door) 
+5. [Bronmateriaal en documentatie](https://github.com/HeinPauwelyn/Routeplanner/wiki#bronmateriaal-en-documentatie)
+
 # Doel van de applicatie
 
 Het doel is om gemakkelijk van het ene punt op aarde naar een ander punt gebracht te worden. Op de Google kaart vind je twee pinnen. Er wordt ook nog een lijn getrokken tussen beide punten voor in vogelvlucht uw bestemming te bereiken of via de auto gemakkelijk de kortste route te vinden.
