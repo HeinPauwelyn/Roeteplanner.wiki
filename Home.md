@@ -37,7 +37,7 @@ Met de navigation drawer kan je gemakkelijk gaan navigeren tussen de verschillen
 
 ## De kaart
 
-De Google kaart werd gerealiseerd door een nieuwe ‘Google Maps Acticity’ toe te voegen. Hier heb ik echter een paar zaken aangepast. Ten eerste heb ik de Activity aangepast door een Fragment te gebruiken en de newInstance() methode te overschrijven waardoor ik een eigen object genaamd Route.
+De Google kaart werd gerealiseerd door een nieuwe _'Google Maps Acticity'_ toe te voegen. Hier heb ik echter een paar zaken aangepast. Ten eerste heb ik de `Activity` aangepast door een `Fragment` te gebruiken en de `newInstance()` methode te overschrijven waardoor ik een eigen object genaamd `Route`.
 
 ![image](https://cloud.githubusercontent.com/assets/16222780/17628230/bd7b694c-60b4-11e6-998a-f3ec2d198f79.png)
 
@@ -62,7 +62,7 @@ Hier kwam ik een paar problemen tegen.
 
 * Het eerste probleem was dat de kaart niet wilde reageren op de acties van de gebruiker. Dit is ondertussen opgelost door de support library te negeren.
 * Ook wilde de kaart niet meer opnieuw laden als de gebruiker hem voor een tweede keer wilt weergeven. Dit is opgelost door het antwoord op [deze vraag op Stack Overflow](http://stackoverflow.com/questions/14083950/duplicate-id-tag-null-or-parent-id-with-another-fragment-for-com-google-androi/14695397#14695397).
-* Het derde en het laatste probleem was dat de onMapReady(GoogleMap) methode niet uitgevoerd werd als de kaart geladen was. Door het toevoegen van onderstaande code was dit opgelost.
+* Het derde en het laatste probleem was dat de `onMapReady(GoogleMap)` methode niet uitgevoerd werd als de kaart geladen was. Door het toevoegen van onderstaande code was dit opgelost.
 
 ```java
 MapFragment mapFragment = (MapFragment) getFragmentManager().findFragmentById(R.id.mapFragment);
@@ -75,7 +75,7 @@ Voor het verkrijgen van de coördinaten op de nieuwe locatie activity, wordt er 
 
 [`http://maps.googleapis.com/maps/api/geocode/json?sensor=false&language=nlbe&address=graaf%20karel%20de%20goedelaan%20kortrijk`](http://maps.googleapis.com/maps/api/geocode/json?sensor=false&language=nlbe&address=graaf%20karel%20de%20goedelaan%20kortrijk)
 
-Het onderlijnde gedeelte is het ingevoerde adres op de activity. Google houd rekening met typ- en spellingsfouten. De teruggekeerde JSON data wordt hierna uitgelezen, verwerkt, gestockeerd in de opslagplaats en teruggestuurd naar de activity.
+Het onderlijnde gedeelte is het ingevoerde adres op de activity. Google houd rekening met typ- en spellingfouten. De teruggekeerde JSON data wordt hierna uitgelezen, verwerkt, gestockeerd in de opslagplaats en teruggestuurd naar de activity.
 
 ## Opslaan van ingevoerde plaatsen
 
