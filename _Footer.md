@@ -4,7 +4,7 @@
 
 # Bronmateriaal en documentatie
 
-* Presentaties en demo’s dhr. Walcarius S. voor het vak Mobile App. Development
+* Presentaties en demo’s [dhr. **@Walcarius** S. ][7] voor het vak Mobile App. Development
 * Afbeelding op navigation drawer: [pixabay.com][4]
 * Logo applicatie: [iconmonstr.com][5]
 * Stack Overflow: 
@@ -19,3 +19,4 @@
 [4]: https://pixabay.com/en/map-location-navigation-symbol-525349/
 [5]: http://iconmonstr.com/crosshair-10/
 [6]: https://developers.google.com/maps/documentation/android-api/
+[7]: https://github.com/walcariuss
