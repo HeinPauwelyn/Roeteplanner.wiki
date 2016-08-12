@@ -1,3 +1,5 @@
+> Deze wiki is het verlag dat mee ingediend werd met het project.
+
 # Doel van de applicatie
 
 Het doel is om gemakkelijk van het ene punt op aarde naar een ander punt gebracht te worden. Op de Google kaart vind je twee pinnen. Er wordt ook nog een lijn getrokken tussen beide punten voor in vogelvlucht uw bestemming te bereiken of via de auto gemakkelijk de kortste route te vinden.
