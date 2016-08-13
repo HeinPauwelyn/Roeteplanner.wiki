@@ -36,11 +36,11 @@ Die Navigationsleiste können Sie gehen zwischen den verschiedenen Fragmenten le
 
 ## Die Karte
 
-Die Google-Karte wurde durch das Hinzufügen einer neuen _'Google Karten Acticity'_ erreicht. Hier aber änderte ich ein paar Dinge. Zum einen habe ich die `Activity` angepasst durch einen` Fragment` mit und überschreiben Sie die `newInstance ()` Methode so dass ich mit einem `Route` Objekt aufgerufen.
+Die Google-Karte wurde durch das Hinzufügen einer neuen _'Google Maps Activity'_ erreicht. Hier aber änderte ich ein paar Dinge. Zum einen habe ich die `Activity` angepasst durch einen `Fragment` mit und überschreiben Sie die `newInstance()` Methode so dass ich mit einem `Route` Objekt aufgerufen.
 
 ![image](https://cloud.githubusercontent.com/assets/16222780/17628230/bd7b694c-60b4-11e6-998a-f3ec2d198f79.png)
 
-Anschließend wurde es in der `onMapReady (GoogleMap)` Code für die Platzierung der Stifte und dem Polygon hinzugefügt. Dies wird wie folgt formatiert.
+Anschließend wurde es in der `onMapReady(GoogleMap)` Code für die Platzierung der Stifte und dem Polygon hinzugefügt. Dies wird wie folgt formatiert.
 
 ```Java
 if (_route != null && _route.getAankomstLocatie() != null && _route.getVertrekLocatie() != null) 
@@ -60,8 +60,8 @@ if (_route != null && _route.getAankomstLocatie() != null && _route.getVertrekLo
 Hier traf ich ein paar Probleme.
 
 * Das erste Problem war, dass die Karte nicht auf Benutzeraktionen reagiert hat. Dies wird nun durch das Ignorieren der Support-Bibliothek gelöst.
-* Wollte sich auch die Karte nicht neu geladen, wenn der Benutzer ihn ein zweites Mal zu sehen. Dies wird durch die Antwort auf [diese Frage auf Stack gelöst Overflow](http://stackoverflow.com/questions/14083950/duplicate-id-tag-null-or-parent-id-with-another-fragment-for-com-google-androi/14695397#14695397).
-* Die dritte und letzte Problem war, dass die `onMapReady (GoogleMap)` Methode, wenn die Karte geladen wurde nicht ausgeführt wurde. Durch die Zugabe von unten den Code wurde behoben.
+* Wollte sich auch die Karte nicht neu geladen, wenn der Benutzer ihn ein zweites Mal zu sehen. Dies wird durch die Antwort auf [diese Frage gelöst auf StackOverflow](http://stackoverflow.com/questions/14083950/duplicate-id-tag-null-or-parent-id-with-another-fragment-for-com-google-androi/14695397#14695397).
+* Die dritte und letzte Problem war, dass die `onMapReady(GoogleMap)` Methode, wenn die Karte geladen wurde nicht ausgeführt wurde. Durch die Zugabe von unten den Code wurde behoben.
 
 ```java
 MapFragment mapFragment = (MapFragment) getFragmentManager().findFragmentById(R.id.mapFragment);
@@ -87,8 +87,8 @@ Die `LocatieRepo` wird verwendet, um die eingegebenen Orten wie lokale Speicheru
 * Logo-Applikation: [iconmonstr.com][5]
 * Stack Overflow: 
   * [`mapview.onmapready()` never called in fragment for load google map in mapview][1]
-  * [loading fragment with google map gives exception when return][2]
-  * [duplicate id tag null or parent id with another fragment for `com.google.android.gms.maps.MapFragment`][3]
+  * [Loading fragment with google map gives exception when return][2]
+  * [Duplicate id tag null or parent id with another fragment for `com.google.android.gms.maps.MapFragment`][3]
 * Google Dokumentation: [developers.google.com/maps][6]
 
 [1]: http://stackoverflow.com/questions/36809284/mapview-onmapready-never-called-in-fragment-for-load-google-map-in-mapview
