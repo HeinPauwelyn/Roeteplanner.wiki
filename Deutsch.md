@@ -8,8 +8,7 @@
    1. [Die Karte](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#die-karte)
    2. [Um die Koordinaten erhalten](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#um-die-koordinaten-erhalten)
    3. [Speichern Sie importierte Orte](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#speichern-sie-importierte-orte)
-4. [Gecreëerd door](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#gecre%C3%ABerd-door)
-5. [Bronmateriaal en documentatie](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#bronmateriaal-en-documentatie)
+4. [Quellenmaterial und Dokumentation](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#Quellenmaterial-und-Dokumentation)
 
 # Das Ziel der Anwendung
 
@@ -80,3 +79,22 @@ Der fettgedruckte Teil ist die eingegebene Adresse auf die Aktivität. Google Ti
 ## Speichern Sie importierte Orte
 
 Die `LocatieRepo` wird verwendet, um die eingegebenen Orten wie lokale Speicherung auf dem Gerät zu schreiben. Für alle Standorte im Lesen zu schreiben JSON verwendet.
+
+# Quellenmaterial und Dokumentation
+
+* Präsentationen und Demos  [dhr. **@Walcarius** S. ][7] für den Kurs Mobile App. Development
+* Bild auf navigation drawer: [pixabay.com][4]
+* Logo-Applikation: [iconmonstr.com][5]
+* Stack Overflow: 
+  * [`mapview.onmapready()` never called in fragment for load google map in mapview][1]
+  * [loading fragment with google map gives exception when return][2]
+  * [duplicate id tag null or parent id with another fragment for `com.google.android.gms.maps.MapFragment`][3]
+* Google Dokumentation: [developers.google.com/maps][6]
+
+[1]: http://stackoverflow.com/questions/36809284/mapview-onmapready-never-called-in-fragment-for-load-google-map-in-mapview
+[2]: http://stackoverflow.com/questions/37204838/loading-fragment-with-google-map-gives-exception-when-return
+[3]: http://stackoverflow.com/questions/14083950/duplicate-id-tag-null-or-parent-id-with-another-fragment-for-com-google-androi/14695397#14695397
+[4]: https://pixabay.com/en/map-location-navigation-symbol-525349/
+[5]: http://iconmonstr.com/crosshair-10/
+[6]: https://developers.google.com/maps/documentation/android-api/
+[7]: https://github.com/walcariuss
