@@ -15,4 +15,5 @@ Télécharger la version néerlandaise:<br/>
 Herunterladen niederländische Version:<br/>
 Download Dutch version:<br/>
 
-* [pdf](https://github.com/HeinPauwelyn/Routeplanner/blob/master/Project%20Android%20development.pdf)
+* [PDF](https://github.com/HeinPauwelyn/Routeplanner/blob/master/Project%20Android%20development.pdf)
+* [Word](https://github.com/HeinPauwelyn/Routeplanner/blob/master/Project%20Android%20development.docx)
