@@ -1,6 +1,6 @@
 Deze wiki is beschikbaar in: <br/>
-Ce wiki est disponible en:</br>
-Dieses Wiki ist verfügbar in:</br>
+Ce wiki est disponible en: <br/>
+Dieses Wiki ist verfügbar in: <br/>
 This wiki is available in:
 
 * [Nederlands](https://github.com/HeinPauwelyn/Routeplanner/wiki/Nederlands)
