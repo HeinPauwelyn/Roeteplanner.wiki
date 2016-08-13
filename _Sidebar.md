@@ -1,7 +1,9 @@
 Deze wiki is beschikbaar in: <br/>
-This wiki is available in:<br/>
-Ce wiki est disponible en:
+Ce wiki est disponible en:</br>
+Dieses Wiki ist verfügbar in:</br>
+This wiki is available in:
 
-* [Nederlands](https://github.com/HeinPauwelyn/Routeplanner/wiki)
-* [English](https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich)
+* [Nederlands](https://github.com/HeinPauwelyn/Routeplanner/wiki/Nederlands)
 * [Français](https://github.com/HeinPauwelyn/Routeplanner/wiki/Français)
+* [Deutsch](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch)
+* [English](https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich)
