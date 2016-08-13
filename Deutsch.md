@@ -2,15 +2,15 @@
 
 # Index
 
-1. [Das Ziel der Anwendung](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#das-ziel-der-anwendung)
-2. [Bedienung und Screenshots der Anwendung](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#bedienung-und-screenshots-der-anwendung)
+1. [Das Ziel der Applikation](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#das-ziel-der-applikation)
+2. [Bedienung und Screenshots der Applikation](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#bedienung-und-screenshots-der-applikation)
 3. [Realisierung](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#realisierung)
    1. [Die Karte](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#die-karte)
    2. [Um die Koordinaten erhalten](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#um-die-koordinaten-erhalten)
    3. [Speichern Sie importierte Orte](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#speichern-sie-importierte-orte)
 4. [Quellenmaterial und Dokumentation](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#quellenmaterial-und-dokumentation)
 
-# Das Ziel der Anwendung
+# Das Ziel der Applikation
 
 Das Ziel ist, leicht von einem Punkt auf der Erde zu einem anderen Punkt gebracht werden. Auf der Google-Karte finden Sie zwei Pins. Es ist auch noch eine Linie zwischen zwei Punkten auf den Punkt Ihr Ziel oder einfach gezogen zu erreichen, den kürzesten Weg durch das Auto zu finden.
 
@@ -18,7 +18,7 @@ Hier finden Sie zwei Screenshots der Karte.
 
 <img src="https://cloud.githubusercontent.com/assets/16222780/17628030/c0196420-60b3-11e6-822e-35cf5af25978.png" width = "250" /> <img src="https://cloud.githubusercontent.com/assets/16222780/17628041/c8568924-60b3-11e6-8d58-2309d2e60e15.png" height = "250" />
 
-# Bedienung und Screenshots der Anwendung
+# Bedienung und Screenshots der Applikation
 
 Auf der ersten Seite können Sie eine Abfahrts- und Ankunftspunkt angeben. Sie können die Lupe für Ihre bereits gefunden zuvor eingegebenen Standorten drücken und geben Sie auf der Bildschirmmitte. Schließlich können Sie auf der letzten Seite, um einen neuen Standort eingeben. Geben Sie den Speicherort in das Textfeld ein und klicken Sie auf den Refresh-Button die Position zu bestätigen. Diese verwendet, um eine Google-API für die vollständige Adresse und die Koordinaten des Ortes zu bestimmen.
 
