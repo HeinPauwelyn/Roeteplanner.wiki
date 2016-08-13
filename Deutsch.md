@@ -8,7 +8,7 @@
    1. [Die Karte](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#die-karte)
    2. [Um die Koordinaten erhalten](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#um-die-koordinaten-erhalten)
    3. [Speichern Sie importierte Orte](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#speichern-sie-importierte-orte)
-4. [Quellenmaterial und Dokumentation](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#Quellenmaterial-und-Dokumentation)
+4. [Quellenmaterial und Dokumentation](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#quellenmaterial-und-dokumentation)
 
 # Das Ziel der Anwendung
 
