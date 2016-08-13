@@ -2,14 +2,14 @@
 
 # Index
 
-1. [Das Ziel der Anwendung] (https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#the-aim-of-the-application)
-2. [Betrieb und Screenshots von der application](https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#operation-and-screenshots-of-the-application)
-3. [Realisierung] (https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#realization)
-   1. [Die Karte] (https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#the-card)
-   2. [Um die Koordinaten erhalten] (https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#to-obtain-the-coordinates)
-   3. [Speichern importierte Orte] (https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#save-imported-places)
-4. [Gecreëerd Tür] (https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#gecre%C3%ABerd-door)
-5. [Bronmateriaal en documentatie](https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#bronmateriaal-en-documentatie)
+1. [Das Ziel der Anwendung](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#das-ziel-der-anwendung)
+2. [Bedienung und Screenshots der Anwendung](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#bedienung-und-screenshots-der-anwendung)
+3. [Realisierung](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#realisierung)
+   1. [Die Karte](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#die-karte)
+   2. [Um die Koordinaten erhalten](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#um-die-koordinaten-erhalten)
+   3. [Speichern Sie importierte Orte](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#speichern-sie-importierte-orte)
+4. [Gecreëerd door](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#gecre%C3%ABerd-door)
+5. [Bronmateriaal en documentatie](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#bronmateriaal-en-documentatie)
 
 # Das Ziel der Anwendung
 
@@ -43,20 +43,20 @@ Die Google-Karte wurde durch das Hinzufügen einer neuen _'Google Karten Acticit
 
 Anschließend wurde es in der `onMapReady (GoogleMap)` Code für die Platzierung der Stifte und dem Polygon hinzugefügt. Dies wird wie folgt formatiert.
 
-`` `Java
-if (_route! = null && _route.getAankomstLocatie ()! = null && _route.getVertrekLocatie ()! = null)
+```Java
+if (_route != null && _route.getAankomstLocatie() != null && _route.getVertrekLocatie() != null) 
 {
-    LatLng aankomst = new LatLng (_route.getAankomstLocatie () getLatitude (), _route.getAankomstLocatie () getLongitude ()..);
-    googleMap.addMarker (neue Marker () Position (aankomst) .title ( "aankomst").);
-    googleMap.moveCamera (CameraUpdateFactory.newLatLng (aankomst));
-    
-    LatLng vertrek = new LatLng (_route.getVertrekLocatie () getLatitude (), _route.getVertrekLocatie () getLongitude ()..);
-    googleMap.addMarker (neue Marker () Position (vertrek) .title ( "vertrek").);
-    googleMap.moveCamera (CameraUpdateFactory.newLatLng (vertrek));
+    LatLng aankomst = new LatLng(_route.getAankomstLocatie().getLatitude(), _route.getAankomstLocatie().getLongitude());
+    googleMap.addMarker(new MarkerOptions().position(aankomst).title("aankomst"));
+    googleMap.moveCamera(CameraUpdateFactory.newLatLng(aankomst));
+    
+    LatLng vertrek = new LatLng(_route.getVertrekLocatie().getLatitude(), _route.getVertrekLocatie().getLongitude());
+    googleMap.addMarker(new MarkerOptions().position(vertrek).title("vertrek"));
+    googleMap.moveCamera(CameraUpdateFactory.newLatLng(vertrek));
 
-    googleMap.addPolygon (neue Polygon () hinzufügen (aankomst, vertrek) .fillColor (Color.BLUE) .strokeWidth (2).);
+    googleMap.addPolygon(new PolygonOptions().add(aankomst, vertrek).fillColor(Color.BLUE).strokeWidth(2));
 }
-`` `
+```
 
 Hier traf ich ein paar Probleme.
 
@@ -64,10 +64,10 @@ Hier traf ich ein paar Probleme.
 * Wollte sich auch die Karte nicht neu geladen, wenn der Benutzer ihn ein zweites Mal zu sehen. Dies wird durch die Antwort auf [diese Frage auf Stack gelöst Overflow](http://stackoverflow.com/questions/14083950/duplicate-id-tag-null-or-parent-id-with-another-fragment-for-com-google-androi/14695397#14695397).
 * Die dritte und letzte Problem war, dass die `onMapReady (GoogleMap)` Methode, wenn die Karte geladen wurde nicht ausgeführt wurde. Durch die Zugabe von unten den Code wurde behoben.
 
-`` `Java
-MapFragment MapFragment = (MapFragment) getFragmentManager () findFragmentById (R.id.mapFragment).
-mapFragment.getMapAsync (RoeteActivity.this);
-`` `
+```java
+MapFragment mapFragment = (MapFragment) getFragmentManager().findFragmentById(R.id.mapFragment);
+mapFragment.getMapAsync(RoeteActivity.this);
+```
 
 ## Um die Koordinaten erhalten
 
