@@ -8,8 +8,7 @@
    1. [La carte](https://github.com/HeinPauwelyn/Routeplanner/wiki/Fran%C3%A7ais#la-carte)
    2. [Pour obtenir les coordonnées](https://github.com/HeinPauwelyn/Routeplanner/wiki/Fran%C3%A7ais#pour-obtenir-les-coordonn%C3%A9es)
    3. [Enregistrer endroits importés](https://github.com/HeinPauwelyn/Routeplanner/wiki/Fran%C3%A7ais#enregistrer-endroits-import%C3%A9s)
-4. [Gecreëerd door](https://github.com/HeinPauwelyn/Routeplanner/wiki/Fran%C3%A7ais#gecre%C3%ABerd-door)
-5. [Bronmateriaal en documentatie](https://github.com/HeinPauwelyn/Routeplanner/wiki/Fran%C3%A7ais#bronmateriaal-en-documentatie)
+4. [Matériel source et documentation](https://github.com/HeinPauwelyn/Routeplanner/wiki/Fran%C3%A7ais#Matériel-source-et-documentation)
 
 # Le but de l'application
 
@@ -80,3 +79,22 @@ La partie en gras est l'adresse indiquée à l'activité. Google garde fautes de
 ## Enregistrer endroits importés
 
 Le `LocatieRepo` est utilisé pour écrire les lieux entrés comme le stockage local sur le périphérique. Pour tous les endroits à écrire en lecture est utilisé JSON.
+
+# Matériel source et documentation
+
+* présentations et démos [mr. Walcarius S.][7] pour le cours Mobile App. Development
+* Image sûr le navigation drawer: [pixabay.com][4]
+* Logo application: [iconmonstr.com][5]
+* Stack Overflow: 
+  * [`mapview.onmapready()` never called in fragment for load google map in mapview][1]
+  * [loading fragment with google map gives exception when return][2]
+  * [duplicate id tag null or parent id with another fragment for `com.google.android.gms.maps.MapFragment`][3]
+* Google documentation: [developers.google.com/maps][6]
+
+[1]: http://stackoverflow.com/questions/36809284/mapview-onmapready-never-called-in-fragment-for-load-google-map-in-mapview
+[2]: http://stackoverflow.com/questions/37204838/loading-fragment-with-google-map-gives-exception-when-return
+[3]: http://stackoverflow.com/questions/14083950/duplicate-id-tag-null-or-parent-id-with-another-fragment-for-com-google-androi/14695397#14695397
+[4]: https://pixabay.com/en/map-location-navigation-symbol-525349/
+[5]: http://iconmonstr.com/crosshair-10/
+[6]: https://developers.google.com/maps/documentation/android-api/
+[7]: https://github.com/walcariuss
