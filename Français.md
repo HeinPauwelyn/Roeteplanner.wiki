@@ -8,7 +8,7 @@
    1. [La carte](https://github.com/HeinPauwelyn/Routeplanner/wiki/Fran%C3%A7ais#la-carte)
    2. [Pour obtenir les coordonnées](https://github.com/HeinPauwelyn/Routeplanner/wiki/Fran%C3%A7ais#pour-obtenir-les-coordonn%C3%A9es)
    3. [Enregistrer endroits importés](https://github.com/HeinPauwelyn/Routeplanner/wiki/Fran%C3%A7ais#enregistrer-endroits-import%C3%A9s)
-4. [Matériel source et documentation](https://github.com/HeinPauwelyn/Routeplanner/wiki/Fran%C3%A7ais#Matériel-source-et-documentation)
+4. [Matériel source et documentation](https://github.com/HeinPauwelyn/Routeplanner/wiki/Fran%C3%A7ais#mat%C3%A9riel-source-et-documentation)
 
 # Le but de l'application
 
