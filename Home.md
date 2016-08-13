@@ -75,7 +75,7 @@ Voor het verkrijgen van de coördinaten op de nieuwe locatie activity, wordt er 
 
 [<code>http://maps.googleapis.com/maps/api/geocode/json?sensor=false&language=nlbe&address=<b>graaf%20karel%20de%20goedelaan%20kortrijk</b></code>](http://maps.googleapis.com/maps/api/geocode/json?sensor=false&language=nlbe&address=graaf%20karel%20de%20goedelaan%20kortrijk)
 
-Het onderlijnde gedeelte is het ingevoerde adres op de activity. Google houd rekening met typ- en spellingfouten. De teruggekeerde JSON data wordt hierna uitgelezen, verwerkt, gestockeerd in de opslagplaats en teruggestuurd naar de activity.
+Het vette gedeelte is het ingevoerde adres op de activity. Google houd rekening met typ- en spellingfouten. De teruggekeerde JSON data wordt hierna uitgelezen, verwerkt, gestockeerd in de opslagplaats en teruggestuurd naar de activity.
 
 ## Opslaan van ingevoerde plaatsen
 
