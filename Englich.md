@@ -73,9 +73,9 @@ mapFragment.getMapAsync(RoeteActivity.this);
 
 To obtain the coordinates of the new location activity, there is a Google API with the following URL:
 
-[`http://maps.googleapis.com/maps/api/geocode/json?sensor=false&language=nlbe&address=graaf%20karel%20de%20goedelaan%20kortrijk`](http://maps.googleapis.com/maps/api/geocode/json?sensor=false&language=nlbe&address=graaf%20karel%20de%20goedelaan%20kortrijk)
+[<code>http://maps.googleapis.com/maps/api/geocode/json?sensor=false&language=nlbe&address=<b>graaf%20karel%20de%20goedelaan%20kortrijk</b></code>](http://maps.googleapis.com/maps/api/geocode/json?sensor=false&language=nlbe&address=graaf%20karel%20de%20goedelaan%20kortrijk)
 
-The underlined part is the entered address to the activity. Google minding typos and spelling errors. The returned JSON data is then read out, processed, stored in the warehouse and returned to the activity.
+The bold part is the entered address to the activity. Google minding typos and spelling errors. The returned JSON data is then read out, processed, stored in the warehouse and returned to the activity.
 
 ## Save imported places
 
