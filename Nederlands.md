@@ -9,7 +9,6 @@
    2. [Verkrijgen van de coördinaten](https://github.com/HeinPauwelyn/Routeplanner/wikiNederlands#verkrijgen-van-de-co%C3%B6rdinaten)
    3. [Opslaan van ingevoerde plaatsen](https://github.com/HeinPauwelyn/Routeplanner/wiki/Nederlands#opslaan-van-ingevoerde-plaatsen)
 4. [Bronmateriaal en documentatie](https://github.com/HeinPauwelyn/Routeplanner/wiki/Nederlands#bronmateriaal-en-documentatie)
-5. [Gecreëerd door](https://github.com/HeinPauwelyn/Routeplanner/wiki/Nederlands#gecre%C3%ABerd-door) 
 
 # Doel van de applicatie
 
