@@ -11,6 +11,8 @@ This wiki is available in:
 -------------
 
 Download Nederlandse versie:<br/>
-Download Nederlandse versie:<br/>
-Download Nederlandse versie:<br/>
+Télécharger la version néerlandaise:<br/>
+Herunterladen niederländische Version:<br/>
+Download Dutch version:<br/>
+
 * [pdf](https://github.com/HeinPauwelyn/Routeplanner/blob/master/Project%20Android%20development.pdf)
