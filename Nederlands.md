@@ -2,14 +2,14 @@
 
 # Inhoud
 
-1. [Doel van de applicatie](https://github.com/HeinPauwelyn/Routeplanner/wiki#doel-van-de-applicatie)
-2. [Werking en screenshots van de applicatie](https://github.com/HeinPauwelyn/Routeplanner/wiki#werking-en-screenshots-van-de-applicatie)
-3. [Realisatie](https://github.com/HeinPauwelyn/Routeplanner/wiki#realisatie)
-   1. [De kaart](https://github.com/HeinPauwelyn/Routeplanner/wiki#de-kaart)
-   2. [Verkrijgen van de coördinaten](https://github.com/HeinPauwelyn/Routeplanner/wiki#verkrijgen-van-de-co%C3%B6rdinaten)
-   3. [Opslaan van ingevoerde plaatsen](https://github.com/HeinPauwelyn/Routeplanner/wiki#opslaan-van-ingevoerde-plaatsen)
-4. [Gecreëerd door](https://github.com/HeinPauwelyn/Routeplanner/wiki#gecre%C3%ABerd-door) 
-5. [Bronmateriaal en documentatie](https://github.com/HeinPauwelyn/Routeplanner/wiki#bronmateriaal-en-documentatie)
+1. [Doel van de applicatie](https://github.com/HeinPauwelyn/Routeplanner/wiki/Nederlands#doel-van-de-applicatie)
+2. [Werking en screenshots van de applicatie](https://github.com/HeinPauwelyn/Routeplanner/wiki/Nederlands#werking-en-screenshots-van-de-applicatie)
+3. [Realisatie](https://github.com/HeinPauwelyn/Routeplanner/wiki/Nederlands#realisatie)
+   1. [De kaart](https://github.com/HeinPauwelyn/Routeplanner/wiki/Nederlands#de-kaart)
+   2. [Verkrijgen van de coördinaten](https://github.com/HeinPauwelyn/Routeplanner/wikiNederlands#verkrijgen-van-de-co%C3%B6rdinaten)
+   3. [Opslaan van ingevoerde plaatsen](https://github.com/HeinPauwelyn/Routeplanner/wiki/Nederlands#opslaan-van-ingevoerde-plaatsen)
+4. [Gecreëerd door](https://github.com/HeinPauwelyn/Routeplanner/wiki/Nederlands#gecre%C3%ABerd-door) 
+5. [Bronmateriaal en documentatie](https://github.com/HeinPauwelyn/Routeplanner/wiki/Nederlands#bronmateriaal-en-documentatie)
 
 # Doel van de applicatie
 
