@@ -2,14 +2,14 @@
 
 # Indice
 
-1. [Le but de l'application] (https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#the-aim-of-the-application)
-2. [Opération et captures d'écran de la application](https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#operation-and-screenshots-of-the-application)
-3. [Réalisation] (https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#realization)
-   1. [La carte] (https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#the-card)
-   2. [Pour obtenir les coordonnées] (https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#to-obtain-the-coordinates)
-   3. [Enregistrer endroits importés] (https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#save-imported-places)
-4. [porte Gecreëerd] (https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#gecre%C3%ABerd-door)
-5. [Bronmateriaal en documentatie](https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#bronmateriaal-en-documentatie)
+1. [Le but de l'application](https://github.com/HeinPauwelyn/Routeplanner/wiki/Fran%C3%A7ais#le-but-de-lapplication)
+2. [Opération et captures d'écran de la application](https://github.com/HeinPauwelyn/Routeplanner/wiki/Fran%C3%A7ais#exploitation-et-captures-d%C3%A9cran-de-lapplication)
+3. [La concrétisation](https://github.com/HeinPauwelyn/Routeplanner/wiki/Fran%C3%A7ais#la-concr%C3%A9tisation)
+   1. [La carte](https://github.com/HeinPauwelyn/Routeplanner/wiki/Fran%C3%A7ais#la-carte)
+   2. [Pour obtenir les coordonnées](https://github.com/HeinPauwelyn/Routeplanner/wiki/Fran%C3%A7ais#pour-obtenir-les-coordonn%C3%A9es)
+   3. [Enregistrer endroits importés](https://github.com/HeinPauwelyn/Routeplanner/wiki/Fran%C3%A7ais#enregistrer-endroits-import%C3%A9s)
+4. [Gecreëerd door](https://github.com/HeinPauwelyn/Routeplanner/wiki/Fran%C3%A7ais#gecre%C3%ABerd-door)
+5. [Bronmateriaal en documentatie](https://github.com/HeinPauwelyn/Routeplanner/wiki/Fran%C3%A7ais#bronmateriaal-en-documentatie)
 
 # Le but de l'application
 
