@@ -82,7 +82,7 @@ Die `LocatieRepo` wird verwendet, um die eingegebenen Orten wie lokale Speicheru
 
 # Quellenmaterial und Dokumentation
 
-* Präsentationen und Demos  [dhr. **@Walcarius** S. ][7] für den Kurs Mobile App. Development
+* Präsentationen und Demos [mr. **@Walcarius** S. ][7] für den Kurs Mobile App. Development
 * Bild auf navigation drawer: [pixabay.com][4]
 * Logo-Applikation: [iconmonstr.com][5]
 * Stack Overflow: 
