@@ -8,8 +8,7 @@
    1. [The card](https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#the-card)
    2. [To obtain the coordinates](https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#to-obtain-the-coordinates)
    3. [Save imported places](https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#save-imported-places)
-4. [Gecreëerd door](https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#gecre%C3%ABerd-door)
-5. [Bronmateriaal en documentatie](https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#bronmateriaal-en-documentatie)
+4. [Source material and documentation](https://github.com/HeinPauwelyn/Routeplanner/wiki/Englich#source-material-and-documentation)
 
 # The aim of the application 
 
@@ -80,3 +79,22 @@ The bold part is the entered address to the activity. Google minding typos and s
 ## Save imported places
 
 The `LocatieRepo` is used to write the entered places like local storage on the device. For all locations to write in reading is used JSON.
+
+# Source material and documentation
+
+* presentations and demo’s [mr. **@Walcarius** S. ][7] for the course Mobile App. Development
+* Image on navigation drawer: [pixabay.com][4]
+* Icon application: [iconmonstr.com][5]
+* Stack Overflow: 
+  * [`mapview.onmapready()` never called in fragment for load google map in mapview][1]
+  * [loading fragment with google map gives exception when return][2]
+  * [duplicate id tag null or parent id with another fragment for `com.google.android.gms.maps.MapFragment`][3]
+* Google documentation: [developers.google.com/maps][6]
+
+[1]: http://stackoverflow.com/questions/36809284/mapview-onmapready-never-called-in-fragment-for-load-google-map-in-mapview
+[2]: http://stackoverflow.com/questions/37204838/loading-fragment-with-google-map-gives-exception-when-return
+[3]: http://stackoverflow.com/questions/14083950/duplicate-id-tag-null-or-parent-id-with-another-fragment-for-com-google-androi/14695397#14695397
+[4]: https://pixabay.com/en/map-location-navigation-symbol-525349/
+[5]: http://iconmonstr.com/crosshair-10/
+[6]: https://developers.google.com/maps/documentation/android-api/
+[7]: https://github.com/walcariuss
