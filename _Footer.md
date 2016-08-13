@@ -1,6 +1,3 @@
-Gecreëerd door:<br/>
-Créé par:<br/>
-Erstellt von:<br/>
-Created by:<br/>
+Gecreëerd door:
 
 * [**@HeinPauwelyn**](https://github.com/HeinPauwelyn) - Student / Étudiant / Schüler / Student NMCT
