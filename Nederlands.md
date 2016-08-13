@@ -8,8 +8,8 @@
    1. [De kaart](https://github.com/HeinPauwelyn/Routeplanner/wiki/Nederlands#de-kaart)
    2. [Verkrijgen van de coördinaten](https://github.com/HeinPauwelyn/Routeplanner/wikiNederlands#verkrijgen-van-de-co%C3%B6rdinaten)
    3. [Opslaan van ingevoerde plaatsen](https://github.com/HeinPauwelyn/Routeplanner/wiki/Nederlands#opslaan-van-ingevoerde-plaatsen)
-4. [Gecreëerd door](https://github.com/HeinPauwelyn/Routeplanner/wiki/Nederlands#gecre%C3%ABerd-door) 
-5. [Bronmateriaal en documentatie](https://github.com/HeinPauwelyn/Routeplanner/wiki/Nederlands#bronmateriaal-en-documentatie)
+4. [Bronmateriaal en documentatie](https://github.com/HeinPauwelyn/Routeplanner/wiki/Nederlands#bronmateriaal-en-documentatie)
+5. [Gecreëerd door](https://github.com/HeinPauwelyn/Routeplanner/wiki/Nederlands#gecre%C3%ABerd-door) 
 
 # Doel van de applicatie
 
@@ -80,12 +80,6 @@ Het vette gedeelte is het ingevoerde adres op de activity. Google houd rekening 
 ## Opslaan van ingevoerde plaatsen
 
 De `LocatieRepo` wordt gebruikt om de ingevoerde plaatsen weg te schrijven als local storage op het toestel. Voor alle locaties weg te schrijven in inlezen wordt er JSON gebruikt.
-
-------------------------
-
-# Gecreëerd door
-
-* [**@HeinPauwelyn**](https://github.com/HeinPauwelyn) - Student NMCT
 
 # Bronmateriaal en documentatie
 
