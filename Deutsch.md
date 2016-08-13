@@ -5,9 +5,9 @@
 1. [Das Ziel der Anwendung](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#das-ziel-der-anwendung)
 2. [Bedienung und Screenshots der Anwendung](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#bedienung-und-screenshots-der-anwendung)
 3. [Realisierung](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#realisierung)
-   1. [Die Karte](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#die-karte)
-   2. [Um die Koordinaten erhalten](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#um-die-koordinaten-erhalten)
-   3. [Speichern Sie importierte Orte](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#speichern-sie-importierte-orte)
+   1. [Die Karte](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#die-karte)
+   2. [Um die Koordinaten erhalten](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#um-die-koordinaten-erhalten)
+   3. [Speichern Sie importierte Orte](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#speichern-sie-importierte-orte)
 4. [Gecreëerd door](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#gecre%C3%ABerd-door)
 5. [Bronmateriaal en documentatie](https://github.com/HeinPauwelyn/Routeplanner/wiki/Deutsch#bronmateriaal-en-documentatie)
 
